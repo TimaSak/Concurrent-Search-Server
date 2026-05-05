@@ -1,0 +1,162 @@
+AL-HUSSEIN TECHNICAL UNIVERSITY: GAME DEVELOPMENT DEPARTMENT CATALOGUE
+================================================================================
+
+COURSE ID: GD-6321-000001
+TITLE: Game Development Specialization Module 1
+TECHNICAL FOCUS: Game AI
+SYLLABUS DETAIL: This module focuses on Game AI within the game production lifecycle. Learning outcomes emphasize a technical index of 0.6632. Assessment is based on a project worth 27%.
+LAB EQUIPMENT: Graphics Workstation 74 in KHBP Lab B
+----------------------------------------
+COURSE ID: GD-2740-000002
+TITLE: Game Development Specialization Module 2
+TECHNICAL FOCUS: Game Monetization
+SYLLABUS DETAIL: This module focuses on Game Monetization within the game production lifecycle. Learning outcomes emphasize a technical index of 0.5448. Assessment is based on a project worth 43%.
+LAB EQUIPMENT: Graphics Workstation 156 in KHBP Lab E
+----------------------------------------
+COURSE ID: GD-3376-000003
+TITLE: Game Development Specialization Module 3
+TECHNICAL FOCUS: Game AI
+SYLLABUS DETAIL: This module focuses on Game AI within the game production lifecycle. Learning outcomes emphasize a technical index of 0.2330. Assessment is based on a project worth 27%.
+LAB EQUIPMENT: Graphics Workstation 187 in KHBP Lab B
+----------------------------------------
+COURSE ID: GD-2893-000004
+TITLE: Game Development Specialization Module 4
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.3438. Assessment is based on a project worth 37%.
+LAB EQUIPMENT: Graphics Workstation 14 in KHBP Lab A
+----------------------------------------
+COURSE ID: GD-6990-000005
+TITLE: Game Development Specialization Module 5
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.1054. Assessment is based on a project worth 41%.
+LAB EQUIPMENT: Graphics Workstation 151 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-6537-000006
+TITLE: Game Development Specialization Module 6
+TECHNICAL FOCUS: Game Monetization
+SYLLABUS DETAIL: This module focuses on Game Monetization within the game production lifecycle. Learning outcomes emphasize a technical index of 0.1652. Assessment is based on a project worth 19%.
+LAB EQUIPMENT: Graphics Workstation 11 in KHBP Lab E
+----------------------------------------
+COURSE ID: GD-4019-000007
+TITLE: Game Development Specialization Module 7
+TECHNICAL FOCUS: C# Scripting
+SYLLABUS DETAIL: This module focuses on C# Scripting within the game production lifecycle. Learning outcomes emphasize a technical index of 0.5641. Assessment is based on a project worth 37%.
+LAB EQUIPMENT: Graphics Workstation 92 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-9853-000008
+TITLE: Game Development Specialization Module 8
+TECHNICAL FOCUS: Character Animation
+SYLLABUS DETAIL: This module focuses on Character Animation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.8744. Assessment is based on a project worth 44%.
+LAB EQUIPMENT: Graphics Workstation 171 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-1092-000009
+TITLE: Game Development Specialization Module 9
+TECHNICAL FOCUS: Shader Programming
+SYLLABUS DETAIL: This module focuses on Shader Programming within the game production lifecycle. Learning outcomes emphasize a technical index of 0.3503. Assessment is based on a project worth 19%.
+LAB EQUIPMENT: Graphics Workstation 122 in KHBP Lab A
+----------------------------------------
+COURSE ID: GD-7053-000010
+TITLE: Game Development Specialization Module 10
+TECHNICAL FOCUS: Game Physics
+SYLLABUS DETAIL: This module focuses on Game Physics within the game production lifecycle. Learning outcomes emphasize a technical index of 0.6439. Assessment is based on a project worth 27%.
+LAB EQUIPMENT: Graphics Workstation 21 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-5132-000011
+TITLE: Game Development Specialization Module 11
+TECHNICAL FOCUS: Augmented Reality (AR)
+SYLLABUS DETAIL: This module focuses on Augmented Reality (AR) within the game production lifecycle. Learning outcomes emphasize a technical index of 0.4236. Assessment is based on a project worth 34%.
+LAB EQUIPMENT: Graphics Workstation 110 in KHBP Lab E
+----------------------------------------
+COURSE ID: GD-8489-000012
+TITLE: Game Development Specialization Module 12
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.5824. Assessment is based on a project worth 17%.
+LAB EQUIPMENT: Graphics Workstation 189 in KHBP Lab A
+----------------------------------------
+COURSE ID: GD-6171-000013
+TITLE: Game Development Specialization Module 13
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.5395. Assessment is based on a project worth 25%.
+LAB EQUIPMENT: Graphics Workstation 150 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-1376-000014
+TITLE: Game Development Specialization Module 14
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.6212. Assessment is based on a project worth 25%.
+LAB EQUIPMENT: Graphics Workstation 198 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-8923-000015
+TITLE: Game Development Specialization Module 15
+TECHNICAL FOCUS: UI/UX for Games
+SYLLABUS DETAIL: This module focuses on UI/UX for Games within the game production lifecycle. Learning outcomes emphasize a technical index of 0.9141. Assessment is based on a project worth 32%.
+LAB EQUIPMENT: Graphics Workstation 143 in KHBP Lab A
+----------------------------------------
+COURSE ID: GD-9460-000016
+TITLE: Game Development Specialization Module 16
+TECHNICAL FOCUS: C# Scripting
+SYLLABUS DETAIL: This module focuses on C# Scripting within the game production lifecycle. Learning outcomes emphasize a technical index of 0.2889. Assessment is based on a project worth 19%.
+LAB EQUIPMENT: Graphics Workstation 30 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-8947-000017
+TITLE: Game Development Specialization Module 17
+TECHNICAL FOCUS: 3D Modeling
+SYLLABUS DETAIL: This module focuses on 3D Modeling within the game production lifecycle. Learning outcomes emphasize a technical index of 0.1850. Assessment is based on a project worth 20%.
+LAB EQUIPMENT: Graphics Workstation 16 in KHBP Lab E
+----------------------------------------
+COURSE ID: GD-1693-000018
+TITLE: Game Development Specialization Module 18
+TECHNICAL FOCUS: 3D Modeling
+SYLLABUS DETAIL: This module focuses on 3D Modeling within the game production lifecycle. Learning outcomes emphasize a technical index of 0.7288. Assessment is based on a project worth 30%.
+LAB EQUIPMENT: Graphics Workstation 101 in KHBP Lab E
+----------------------------------------
+COURSE ID: GD-8781-000019
+TITLE: Game Development Specialization Module 19
+TECHNICAL FOCUS: UI/UX for Games
+SYLLABUS DETAIL: This module focuses on UI/UX for Games within the game production lifecycle. Learning outcomes emphasize a technical index of 0.7755. Assessment is based on a project worth 20%.
+LAB EQUIPMENT: Graphics Workstation 182 in KHBP Lab A
+----------------------------------------
+COURSE ID: GD-6848-000020
+TITLE: Game Development Specialization Module 20
+TECHNICAL FOCUS: Character Animation
+SYLLABUS DETAIL: This module focuses on Character Animation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.7263. Assessment is based on a project worth 42%.
+LAB EQUIPMENT: Graphics Workstation 141 in KHBP Lab C
+----------------------------------------
+COURSE ID: GD-1667-000021
+TITLE: Game Development Specialization Module 21
+TECHNICAL FOCUS: C# Scripting
+SYLLABUS DETAIL: This module focuses on C# Scripting within the game production lifecycle. Learning outcomes emphasize a technical index of 0.6762. Assessment is based on a project worth 21%.
+LAB EQUIPMENT: Graphics Workstation 195 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-9522-000022
+TITLE: Game Development Specialization Module 22
+TECHNICAL FOCUS: Multi-player Networking
+SYLLABUS DETAIL: This module focuses on Multi-player Networking within the game production lifecycle. Learning outcomes emphasize a technical index of 0.2042. Assessment is based on a project worth 37%.
+LAB EQUIPMENT: Graphics Workstation 41 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-4634-000023
+TITLE: Game Development Specialization Module 23
+TECHNICAL FOCUS: Game Monetization
+SYLLABUS DETAIL: This module focuses on Game Monetization within the game production lifecycle. Learning outcomes emphasize a technical index of 0.7896. Assessment is based on a project worth 26%.
+LAB EQUIPMENT: Graphics Workstation 35 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-5547-000024
+TITLE: Game Development Specialization Module 24
+TECHNICAL FOCUS: UI/UX for Games
+SYLLABUS DETAIL: This module focuses on UI/UX for Games within the game production lifecycle. Learning outcomes emphasize a technical index of 0.5802. Assessment is based on a project worth 16%.
+LAB EQUIPMENT: Graphics Workstation 85 in KHBP Lab B
+----------------------------------------
+COURSE ID: GD-2755-000025
+TITLE: Game Development Specialization Module 25
+TECHNICAL FOCUS: Game Sound Design
+SYLLABUS DETAIL: This module focuses on Game Sound Design within the game production lifecycle. Learning outcomes emphasize a technical index of 0.3172. Assessment is based on a project worth 37%.
+LAB EQUIPMENT: Graphics Workstation 90 in KHBP Lab D
+----------------------------------------
+COURSE ID: GD-9311-000026
+TITLE: Game Development Specialization Module 26
+TECHNICAL FOCUS: Procedural Generation
+SYLLABUS DETAIL: This module focuses on Procedural Generation within the game production lifecycle. Learning outcomes emphasize a technical index of 0.3789. Assessment is based on a project worth 29%.
+LAB EQUIPMENT: Graphics Workstation 116 in KHBP Lab A
+----------------------------------------
+
+================================================================================
+END OF GAME DEVELOPMENT CATALOGUE

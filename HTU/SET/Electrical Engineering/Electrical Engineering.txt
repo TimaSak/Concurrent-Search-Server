@@ -1,0 +1,7 @@
+The Electrical Engineering program at HTU blends theory and practice, preparing students for modern applications like robotics, AI, and automation through advanced labs and project-based learning.
+
+MEMBERS:
+ - Dr. Sami Al-Rawashdeh
+ - Eng. Layla Al-Momani
+ - Dr. Hisham Al-Qudah
+ - Eng. Omar Al-Nabulsi

@@ -1,0 +1,7 @@
+The Computer Science program at HTU equips students with in-demand skills in programming, cybersecurity, cloud computing, databases, and networks. With hands-on training in modern labs and a curriculum aligned with industry needs, the program prepares graduates to thrive in today’s fast-evolving tech landscape and contribute to innovative digital solutions across sectors.
+
+MEMBERS:
+ - Dr. Zeina Al-Ahmad
+ - Dr. Bassam Al-Sharif
+ - Eng. Youssef Al-Haddad
+ - Eng. Mariam Al-Jaber

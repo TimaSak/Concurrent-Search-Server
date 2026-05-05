@@ -1,0 +1,7 @@
+Game Engine Programmer: Working on the core architecture (like Unity or Unreal Engine).
+
+Gameplay Programmer: Coding the specific mechanics, physics, and rules of a game.
+
+VR/AR Developer: Creating immersive experiences for Virtual and Augmented Reality.
+
+Level Designer: Designing the environment and flow of the game world.

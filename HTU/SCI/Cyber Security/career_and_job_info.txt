@@ -1,0 +1,7 @@
+Penetration Tester (Ethical Hacker): Legally "attacking" systems to find vulnerabilities before criminals do.
+
+Security Architect: Designing secure network infrastructures.
+
+Incident Responder: The "first responder" to a security breach or cyber attack.
+
+Cryptographer: Developing algorithms and systems to encrypt sensitive data.

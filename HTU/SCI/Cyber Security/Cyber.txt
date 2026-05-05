@@ -1,0 +1,11 @@
+Cybersecurity program aims to prepare students to assess the security needs of computer systems and networks, recommend protection solutions and manage security devices, in addition to providing students with advanced skills to protect data confidentiality, availability and integrity, maintain and restore systems, and develop risk management skills to anticipate and avoid cyber threats.
+
+The program focuses on project-based courses designed to provide students with the conceptual and practical background needed to secure careers in cybersecurity and related fields.
+
+The program focuses on project-based courses designed to provide students with the conceptual and practical background needed to secure careers in cybersecurity and related fields.
+
+MEMBERS:
+ - Dr. Zeina Al-Ahmad
+ - Dr. Bassam Al-Sharif
+ - Eng. Youssef Al-Haddad
+ - Eng. Mariam Al-Jaber

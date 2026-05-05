@@ -1,0 +1,6 @@
+HTU’s Game Design and Development program equips students with the skills to create immersive, interactive video games. Integrating computer science, data engineering, and emerging technologies like VR and AR, students master game engines, programming, design principles, and production workflows. 
+MEMBERS:
+ - Dr. Zeina Al-Ahmad
+ - Dr. Bassam Al-Sharif
+ - Eng. Youssef Al-Haddad
+ - Eng. Mariam Al-Jaber

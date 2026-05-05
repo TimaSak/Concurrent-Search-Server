@@ -1,0 +1,46 @@
+Energy Engineering is a multidisciplinary field focused on the efficient, sustainable, and clean production, distribution, and consumption of energy. While it shares common ground with Electrical Engineering—particularly in power systems—Energy Engineering has a broader mandate that includes thermal systems, mechanical efficiency, and environmental policy.
+
+Here are the primary career paths for an Energy Engineering student:
+
+1. Renewable and Alternative Energy
+This sector focuses on harvesting energy from natural, infinite resources to reduce reliance on fossil fuels.
+
+Solar Power Engineer: Designs and optimizes solar photovoltaic (PV) systems and solar thermal farms.
+
+Wind Energy Engineer: Specializes in the layout of wind farms and the mechanical design of turbines to maximize energy capture.
+
+Bioenergy/Biofuel Engineer: Develops systems to convert biological waste or plant matter into usable fuel, such as ethanol or hydrogen.
+
+2. Energy Efficiency and Building Systems
+These engineers work on reducing the energy footprint of existing and new structures, often focusing on "Green Building" standards.
+
+Energy Auditor: Conducts detailed site inspections to identify energy waste and suggests improvements in insulation, lighting, and HVAC systems.
+
+HVAC Systems Engineer: Designs high-efficiency heating, ventilation, and air conditioning systems to minimize power consumption in commercial buildings.
+
+Sustainable Design Consultant: Advises architects on integrating passive solar heating, energy modeling, and LEED certification into building designs.
+
+3. Power Systems and Grid Management
+This area overlaps heavily with Electrical Engineering but focuses more on the integration of diverse energy sources into the grid.
+
+Smart Grid Engineer: Develops digital communication systems that allow the power grid to react to local changes in energy demand and supply automatically.
+
+Energy Storage Engineer: Researches and implements advanced battery technologies, fuel cells, and thermal storage to stabilize energy supply from intermittent sources like wind and sun.
+
+Grid Integration Specialist: Manages the technical challenges of connecting large-scale renewable projects to traditional high-voltage transmission networks.
+
+4. Industrial and Process Energy
+Focuses on the massive energy needs of manufacturing and resource extraction industries.
+
+Industrial Energy Engineer: Optimizes the power usage of large manufacturing plants, refineries, and factories.
+
+Petroleum/Gas Production Engineer: Works within the traditional energy sector to make the extraction and refinement of oil and gas as clean and efficient as possible.
+
+Carbon Capture and Storage (CCS) Specialist: Researches and designs technologies to capture carbon dioxide emissions from industrial processes before they reach the atmosphere.
+
+5. Policy and Consultancy
+These roles focus on the economic and regulatory side of the energy transition.
+
+Energy Policy Analyst: Helps governments and organizations set standards for carbon reduction, emissions targets, and energy legislation.
+
+Energy Procurement Manager: Negotiates energy purchase agreements and tariffs for large organizations to minimize costs and maximize the use of green energy.

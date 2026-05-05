@@ -1,0 +1,6 @@
+The Data Science and Artificial Intelligence program at HTU equips students with cutting-edge skills in data analysis, machine learning, and AI systems. With a strong focus on big data, real-world applications, and industry needs, the program combines advanced academic knowledge with hands-on training, enabling students to design smart solutions, extract insights from data, and thrive in the fast-evolving tech landscape.
+MEMBERS:
+ - Dr. Zeina Al-Ahmad
+ - Dr. Bassam Al-Sharif
+ - Eng. Youssef Al-Haddad
+ - Eng. Mariam Al-Jaber

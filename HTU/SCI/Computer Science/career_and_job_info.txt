@@ -1,0 +1,11 @@
+This is the most common path, focusing on building and maintaining the systems and applications that run on computers and mobile devices.
+
+Software Developer/Engineer: Designing, coding, and testing software.
+
+Front-End Developer: Focusing on the visual and interactive parts of a website.
+
+Back-End Developer: Managing servers, databases, and the "logic" of applications.
+
+Full-Stack Developer: Handling both front-end and back-end responsibilities.
+
+Mobile App Developer: Creating applications specifically for iOS or Android.

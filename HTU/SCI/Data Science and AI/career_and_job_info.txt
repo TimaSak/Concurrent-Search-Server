@@ -1,0 +1,7 @@
+Data Scientist: Using statistics and machine learning to analyze complex data.
+
+Machine Learning Engineer: Designing and implementing AI algorithms and predictive models.
+
+Data Architect: Designing the structures that house and organize massive amounts of data.
+
+Business Intelligence (BI) Analyst: Turning data into actionable business insights.
